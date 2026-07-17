@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me yetimcokyetimcok@gmail.com
 - 😄 Pronouns: It's a simple he
-- ⚡ Fun fact: I live for myself(But I also treat others well and responsibly.)
+
 
 <!---
 kodcuzaza/kodcuzaza is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
