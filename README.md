@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @kodcuzaza
+- 👋 Hi, I’m Muhammed Ali Yetimçok
 - 👀 I’m interested in coding
 - 🌱 I’m currently learning not sure yet
 - 💞️ I’m looking to collaborate on ...
