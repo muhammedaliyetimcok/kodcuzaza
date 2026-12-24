@@ -1,12 +1,12 @@
-- 👋 Hi, I’m Muhammed Ali Yetimçok
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning not sure yet
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me yetimcokyetimcok@gmail.com
-- 😄 Pronouns: It's a simple he
+# Muhammed Ali Yetimçok
 
+Management Information Systems graduate interested in software development, data analytics and machine learning.
 
-<!---
-kodcuzaza/kodcuzaza is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Selected projects
+
+- [Accessible School](https://github.com/muhammedaliyetimcok/accessible-school) — Flutter accessibility prototype for campus life.
+- [Baby Cry Analysis](https://github.com/muhammedaliyetimcok/baby-cry-analysis) — Audio classification and a web interface in Python.
+- [HR Employee Attrition Prediction](https://github.com/muhammedaliyetimcok/hr-employee-attrition-prediction) — Classification and evaluation in R.
+- [Market Basket Analysis](https://github.com/muhammedaliyetimcok/market-basket-analysis) — Association-rule mining and visualization in R.
+
+My current GitHub profile: [muhammedaliyetimcok](https://github.com/muhammedaliyetimcok).
